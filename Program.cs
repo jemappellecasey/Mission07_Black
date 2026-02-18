@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
-using Mission06.Data;
-using Mission06.Models;
+using Mission07.Data;
+using Mission07.Models;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -19,9 +19,9 @@ using (var scope = app.Services.CreateScope())
     if (!db.Movies.Any())
     {
         db.Movies.AddRange(
-            new Movie { CategoryId = 2, Title = "The Shawshank Redemption", Year = 1994, Director = "Frank Darabont", Rating = "R", Edited = false },
-            new Movie { CategoryId = 1, Title = "The Dark Knight", Year = 2008, Director = "Christopher Nolan", Rating = "PG-13", Edited = false },
-            new Movie { CategoryId = 2, Title = "Back to the Future", Year = 1985, Director = "Robert Zemeckis", Rating = "PG", Edited = false }
+            new Movie { CategoryId = 2, Title = "The Shawshank Redemption", Year = 1994, Director = "Frank Darabont", Rating = "R", Edited = false, CopiedToPlex = false },
+            new Movie { CategoryId = 1, Title = "The Dark Knight", Year = 2008, Director = "Christopher Nolan", Rating = "PG-13", Edited = false, CopiedToPlex = false },
+            new Movie { CategoryId = 2, Title = "Back to the Future", Year = 1985, Director = "Robert Zemeckis", Rating = "PG", Edited = false, CopiedToPlex = false }
         );
         db.SaveChanges();
     }

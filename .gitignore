@@ -23,3 +23,8 @@ obj/
 # User secrets
 secrets.json
 appsettings.*.local.json
+
+# SQLite (use the assignment DB from Box; avoid committing local DB state)
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm

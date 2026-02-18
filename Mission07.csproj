@@ -4,6 +4,8 @@
     <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Mission07</AssemblyName>
+    <RootNamespace>Mission07</RootNamespace>
   </PropertyGroup>
 
   <ItemGroup>

@@ -1,7 +1,7 @@
 using Microsoft.EntityFrameworkCore;
-using Mission06.Models;
+using Mission07.Models;
 
-namespace Mission06.Data;
+namespace Mission07.Data;
 
 public class MovieCollectionDbContext : DbContext
 {

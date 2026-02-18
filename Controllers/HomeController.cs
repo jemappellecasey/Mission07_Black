@@ -1,8 +1,8 @@
 using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
-using Mission06.Models;
+using Mission07.Models;
 
-namespace Mission06.Controllers;
+namespace Mission07.Controllers;
 
 public class HomeController : Controller
 {

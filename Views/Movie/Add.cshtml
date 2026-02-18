@@ -1,4 +1,4 @@
-@model Mission06.Models.Movie
+@model Mission07.Models.Movie
 @{
     ViewData["Title"] = "Add Movie";
 }
@@ -36,7 +36,7 @@
         <div class="row">
             <div class="col-md-6 mb-3">
                 <label asp-for="Year" class="form-label">Year</label>
-                <input asp-for="Year" type="number" class="form-control" min="1900" max="2100" placeholder="e.g. 1994" />
+                <input asp-for="Year" type="number" class="form-control" min="1888" max="2100" placeholder="e.g. 1994 (min 1888)" />
                 <span asp-validation-for="Year" class="text-danger"></span>
             </div>
 
@@ -70,6 +70,14 @@
         </div>
 
         <div class="row">
+            <div class="col-md-6 mb-3">
+                <label asp-for="CopiedToPlex" class="form-label">Copied to Plex</label>
+                <div class="form-check mt-2">
+                    <input asp-for="CopiedToPlex" class="form-check-input" type="checkbox" />
+                    <label asp-for="CopiedToPlex" class="form-check-label">Yes</label>
+                </div>
+            </div>
+
             <div class="col-md-6 mb-3">
                 <label asp-for="LentTo" class="form-label">Lent To</label>
                 <input asp-for="LentTo" class="form-control" placeholder="Optional" />

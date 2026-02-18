@@ -1,4 +1,4 @@
-namespace Mission06.Models;
+namespace Mission07.Models;
 
 public class ErrorViewModel
 {

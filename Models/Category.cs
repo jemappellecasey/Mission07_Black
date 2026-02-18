@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace Mission06.Models;
+namespace Mission07.Models;
 
 /// <summary>
 /// Category for a movie (e.g., Comedy, Drama, Action/Adventure).
